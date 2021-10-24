@@ -1,5 +1,9 @@
 After 30-40 years of working with computers, I started working with a MacBook.  These are some tips that make it less painful for me.
 
+## General
+
+The information here will prove to be very useful:  https://www.stuartellis.name/articles/mac-setup/
+
 ## Home and End keys
 Make the Home and End keys do what they're supposed to do.
 
@@ -35,3 +39,5 @@ System Preferences -> Mouse
 
 System Preferences -> Accessibility -> Pointer Control -> Mouse Options button
 * Scrolling Speed: all the way down.  This is actually the scrollwheel acceleration, which we do not want
+
+
