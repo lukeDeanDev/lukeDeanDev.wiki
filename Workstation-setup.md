@@ -4,11 +4,13 @@ Assume that all of this information is out of date, since everything I depend on
 
 # Permissions and Policies
 
-You want a normal unprivileged user account for everyday tasks.  Don't develop as administrator.  Developing as administrator can spoil your ability to have personal preferences, magnify the impact of mistakes and attacks, give you a false impression of how well your software is performing, and mask permissions issues that non-administrators would face.
+Don't develop as administrator.  On Windows this means avoid "Run as Administrator" or giving an administrator password.  On Mac this means avoid doing work under sudo when possible.  Developing as administrator can spoil your ability to have personal preferences, magnify the impact of mistakes and attacks, give you a false impression of how well your software is performing, and mask permissions issues that non-administrators would face.  Apply the Principle of Least Access to your daily activities.
 
 On a Windows machine, set up "Developer Mode" or use "Developer Settings".  This is a useful way to easily allow the machine to show you full true filenames, enable symlinks (which you'll want if you work with monorepos), run PowerShell scripts, and other potentially useful things that your coworkers who aren't using Windows will take for granted.
 
 Plan on keeping your work in directories/folders beneath your personal profile.  Doing this makes it clear that you own the files, so you shouldn't ever be prompted for administrator access to work with them.  If you must run aggressive antivirus software, you may want to exclude these folders from scans.
+
+Install your development tools as locally as common sense allows.  On a Mac, create and keep an "Applications" folder in your profile and install things there.
 
 # Git
 
