@@ -16,6 +16,16 @@ Install your development tools as locally as common sense allows.  On a Mac, cre
 
 On Windows, you'll need to install Git.  There's more than one way to do this.  Lately, I've been using https://gitforwindows.org/ and letting it do whatever the mainstream solution of the day is for credential management.
 
+On Mac, there is a preinstalled Git.  `.gitconfig` controls which command line editor it will use when a command line editor is needed.
+
+```
+git config --global core.editor "nano"
+git config --global user.name "my name"
+git config --global user.email "my email"
+git config --global pull.rebase false
+git config --global diff.external "/Users/path-to/bc.sh"
+```
+
 # Beyond Compare
 
 Install Beyond Compare from https://www.scootersoftware.com/
