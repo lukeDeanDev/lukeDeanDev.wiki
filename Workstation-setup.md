@@ -24,6 +24,14 @@ git config --global user.name "my name"
 git config --global user.email "my email"
 git config --global pull.rebase false
 git config --global diff.external "/Users/path-to/bc.sh"
+git config --global core.excludesFile '~/.gitignore'
+```
+That last one allows us to register a global .gitignore.  This is useful on a Mac because the Finder app tends to strew .DS_Store files all over the place.
+
+```
+~/.gitignore
+---------------
+.DS_Store
 ```
 
 # Beyond Compare
