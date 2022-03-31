@@ -46,7 +46,8 @@ Set it up to be your git diff interface.  Create a little wrapper script that ca
 "C:\Users\{MyId}\AppData\Local\Beyond Compare 4\bcomp.exe" "$2" "$5" | cat
 ```
 or 
-```#!/bin/sh
+```
+#!/bin/sh
 "C:\Program Files\Beyond Compare 4\bcomp.exe" "$2" "$5" | cat
 ```
 if you installed Beyond Compare globally.  So far I've only done this on Windows, but I expect the procedure is similar on other platforms.
@@ -87,7 +88,7 @@ Create the `.atom/recovery` folder in your profile if you run into locking probl
 
 ## Atom plugins
 
-- `linter-eslint` : "Lint JavaScript on the fly, using ESLint"
+- `linter-eslint-node` or `linter-eslint` for older eslint : "Lint JavaScript on the fly, using ESLint"
 - `language-babel` : "JavaScript ES201x, React JSX, Flow and GraphQL Grammar. Babel Transpiler"
 - `prettier-atom` : "Atom plugin for formatting JavaScript using prettier with (optional) prettier-eslint integration"
 - And then there are a number of language-specific plugins that can be useful, like `language-powershell` and `language-vue` if you need those.
