@@ -2,7 +2,7 @@
 
 Having healthy code reviews as a standard part of your development cycle is the most important thing you can do for the quality of your software.
 
-When we think of "quality", we usually think of "tests", but healthy code review can have a bigger impact on long-term quality than any amount of testing.
+When we think of "quality," we usually think of "tests," but healthy code review can have a bigger impact on long-term quality than any amount of testing.
 
 # Fruits of healthy code reviews
 
@@ -10,7 +10,7 @@ When we think of "quality", we usually think of "tests", but healthy code review
 
 * **Shared knowledge** - Code reviews are learning opportunities for everyone involved - reviewers and reviewees.  Everyone has experience and ideas to share.  Healthy code reviews give everyone knowledge they can use today and in the future.
 
-* **Stronger team** - When we review one another's code, we share ideas.  We copy patterns from one another.  We establish "best practices" or at least "team practices".  Do this long enough, and we become comfortable maintaining one another's code.  We learn each other's strengths and weaknesses and how best to support one another.  A strong supportive team is important when things go wrong.
+* **Stronger team** - When we review one another's code, we share ideas.  We copy patterns from one another.  We establish "best practices" or at least "team practices."  Do this long enough, and we become comfortable maintaining one another's code.  We learn each other's strengths and weaknesses and how best to support one another.  A strong supportive team is important when things go wrong.
 
 # How to have healthy code reviews
 
@@ -20,7 +20,7 @@ At its most basic level, code review is communication.  Anything we can do to im
 
 * **Build respect** - This is a fundamental requirement.  If you don't respect the other person, it's very hard to give or take advice or criticism.  Trying to have code review between parties who don't respect one another will only make the relationship worse.  Sit down together and have a beer, share pictures of your pets or kids, or find some other way to connect on a human level before you even think about delving into sensitive activities like judging one another's work.
 
-* **Build trust** - Once you have respect, work on trust.  Specifically, trust that everyone involved in the code review has good intentions and good baseline values when it comes to software development ("quality matters", "code should be maintainable", "code should be testable", "our users deserve respect", etc.).  If that's not clear, work on that first before anything else.  After you trust intentions and values, move on to trusting domain expertise and advice, while keeping in mind that no one is infallible and we all can improve.
+* **Build trust** - Once you have respect, work on trust.  Specifically, trust that everyone involved in the code review has good intentions and good baseline values when it comes to software development ("quality matters," "code should be maintainable," "code should be testable," "our users deserve respect," etc.).  If that's not clear, work on that first before anything else.  After you trust intentions and values, move on to trusting domain expertise and advice while keeping in mind that no one is infallible and we all can improve.
 
 * **Set expectations** - When you submit something for review, what kind of feedback are you looking for?  Do you expect the reviewer to run and test your code?  Are you just looking for validation of your approach?  Talk about that.  When you perform a review, do you tell the reviewee exactly what you looked at, thought about, or tested?  Are you giving them false confidence because they think you looked at more than you actually did?  Try to be clear!
 
@@ -28,7 +28,7 @@ At its most basic level, code review is communication.  Anything we can do to im
 
 That last point is so important that all the rest of my advice will be about attitude.
 
-You can build "pull request templates".  You can mandate checklists for things that reviewers and reviewees have to do.  You can make "team agreements".  These are tools.  I personally don't find much value in templates and checklists.  They're either so general that they're not useful, or they're so specific that they contain lots of things that often don't apply.  Worst of all, they tend to drag my attitude toward "_the point of this code review is just to check a box_" because I'm literally checking boxes.  This is the wrong attitude.
+You can build "pull request templates."  You can mandate checklists for things that reviewers and reviewees have to do.  You can make "team agreements."  These are tools.  I personally don't find much value in templates and checklists.  They're either so general that they're not useful, or they're so specific that they contain lots of things that often don't apply.  Worst of all, they tend to drag my attitude toward "_the point of this code review is just to check a box_" because I'm literally checking boxes.  This is the wrong attitude.
 
 Submitting work for review requires a different attitude than reviewing.  It's a different mindset.  This is a big reason why I need time to switch between reading and writing code.
 
@@ -58,7 +58,7 @@ Even if you have no domain knowledge, even if the code is written in a language 
 
 You can spot mistakes that the automation and other reviewers might miss.
 
-If you have expertise in an area you are reviewing, then your feedback is especially valuable.  Take this opportunity to teach good habits.  Don't be shy about giving advice.  Reference similar code that solves similar problems and critique the differences between that and the author's code.  You might persuade the author to adopt preexisting patterns.  You might see ways to improve preexisting patterns.
+If you have expertise in an area you are reviewing, then your feedback is especially valuable.  Take this opportunity to teach good habits.  Don't be shy about giving advice.  Reference similar code that solves similar problems, and critique the differences between that and the author's code.  You might persuade the author to adopt preexisting patterns.  You might see ways to improve preexisting patterns.
 
 ## _Anything that isn't obvious deserves documentation._
 
@@ -128,11 +128,11 @@ Be appreciative.
 
 ## _The reviewer's time is valuable._
 
-Waste a computer's time before you waste a human's time - in the 21st century, the computer's time is cheaper.  Run the linter.  Run the type-checker.  Run the automated tests.  (Write the automated tests!..)  Find as many dumb mistakes as you can before you ask another person for review.  This will free their mind to look for the big difficult problems that the automation can't help you find.  That's the feedback you want.
+Waste a computer's time before you waste a human's time - in the 21st century, the computer's time is cheaper.  Run the linter.  Run the type-checker.  Run the automated tests.  (Write the automated tests!)  Find as many dumb mistakes as you can before you ask another person for review.  This will free their mind to look for the big difficult problems that the automation can't help you find.  That's the feedback you want.
 
 ## _Designs deserve review before code does._
 
-Understand the problem.  Do some research.  Figure out which tools you'd use to solve it.  Decide how you'd break the solution down into testable maintainable pieces.  Then go have a talk with domain experts.  If you need to write code to find out if the idea is feasible, go do that, but as soon as you can, take your design to the domain experts and get their feedback.  They may like your idea.  They may be able to point you to better tools, better patterns, or preexisting solutions too.  Either way, you've done your homework and you've saved everybody some time by getting buy-in on the idea before you implement it.
+Understand the problem.  Do some research.  Figure out which tools you'd use to solve it.  Decide how you'd break the solution down into testable maintainable pieces.  Then go have a talk with domain experts.  If you need to write code to find out if the idea is feasible, go do that, but as soon as you can, take your design to the domain experts and get their feedback.  They may like your idea.  They may be able to point you to better tools, better patterns, or preexisting solutions too.  Either way, you've done your homework, and you've saved everybody some time by getting buy-in on the idea before you implement it.
 
 Every organization does this differently.  The old "waterfall" method of software engineering mandates formal steps for reviewing requirements and designs before implementation begins.  Modern "agile" methods are less formal about it.  It can be part of "grooming" a "story" before "work" begins.  Still, if you're not getting expert answers to "Am I solving the right problem?" and "Am I solving it the right way?" before you write a lot of code, you're likely wasting a lot of time.
 
@@ -162,6 +162,10 @@ Publicly review your own code.  Annotate the important parts.  If you copied som
 
 ## _Feedback is a gift._
 
-If you're lucky, reviewers will give feedback.  Ultimately, however, it's your name on the project, your deadline, and your customer.  If something's wrong, you will be expected to fix it.  You're not usually beholden to act on any feedback you get, unless it comes from a security officer or someone of similar standing, but you owe it to every reviewer to respond to their feedback in some fashion.  Feedback is a gift that deserves acknowledgement whether it's accepted or not.
+If you're lucky, reviewers will give feedback.  Ultimately, however, it's your name on the project, your deadline, and your customer.  If something's wrong, you will be expected to fix it.  You're not usually beholden to act on any feedback you get unless it comes from a security officer or someone of similar standing, but you owe it to every reviewer to respond to their feedback in some fashion.  Feedback is a gift that deserves acknowledgement whether it's accepted or not.
 
 Try to be objective about the feedback you get.  You've spent hours writing this code and you're very close to it.  Maybe it's hard for you to see just how confusing the names are or how unintuitive the flow is.  This is part of why you need reviews in the first place.
+
+# Conclusion
+
+Before submitting work for review and before sitting down to perform a review, take a breath and make sure your attitudes are in order.  You can't always catch all the bugs, but you can always learn something, teach something, and make your team stronger.  As your relationship with the team improves, it will be easier to give and take feedback.  Quality will improve and happiness will increase.
