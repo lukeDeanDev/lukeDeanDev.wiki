@@ -32,7 +32,7 @@ You can build "pull request templates."  You can mandate checklists for things t
 
 Submitting work for review requires a different attitude than reviewing.  It's a different mindset.  This is a big reason why I need time to switch between reading and writing code.
 
-# Attitudes for Reviewing code
+# Attitudes for reviewing code
 
 ## _The author wants to do a good job, and I want that too._
 
