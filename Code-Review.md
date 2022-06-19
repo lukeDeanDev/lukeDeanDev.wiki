@@ -148,17 +148,17 @@ If you submit a large change, be prepared to be patient.
 
 When you know you're doing something in code that might be misunderstood, use inline comments right there.
 
-When you're introducing nontrivial new modules, stick a README into the module right next to the code and make it part of the code review.
+When you're introducing a nontrivial new module, stick a README into the module right next to the code and make it part of the code review.
 
-When you submit the code for review, reference any tickets, work items, or wiki articles that justify, explain, or set expectations for what you're doing, why, and when it needs to be completed.
+When you submit the code for review, reference any tickets, work items, or wiki articles that justify, explain, or set expectations for what you're doing, why you're doing it, and when it needs to be completed.
 
 ## _Reviewers don't know what I want._
 
-You know where the risky parts of your code are.  You know what you want feedback about.  Tell the reviewers what you're concerned about.  Use tags, descriptive headers, titles, or whatever your group's convention is.
+You know where the risky parts of your code are.  You know what you want feedback about.  Guide the reviewers toward what you're concerned about.  Use tags, descriptive headers, titles, or whatever your group's convention is.
 
-If you're looking for early feedback about where you plan to put your code, how you'll name things, and which tools you plan to use, mark the submission as a "draft" and include a header that explains that it's not complete.  Then reviewers won't waste time on the details that aren't perfect yet.
+If you're looking for early feedback on unfinished code, make that clear.  Mark the submission as a "draft" and include a header that asks for specific feedback on the things you're concerned about.  This practice is especially useful for naming, choosing tools, and getting feedback on your overall approach.
 
-Publicly review your own code.  Annotate the important parts.  If you copied something, annotate where you copied it from.  If you know it will need future work, throw TODO comments on it.  Draw attention to the parts that you lack confidence in.  Call out domain experts by name in those annotations if you want their specific feedback.
+Publicly review your own code.  Annotate the important parts.  If you copied something, annotate where you copied it from.  If you know it will need future work, throw TODO comments on it.  Draw attention to the parts where you lack confidence.  Call out domain experts by name in your annotations if you want their specific feedback.
 
 ## _Feedback is a gift._
 
