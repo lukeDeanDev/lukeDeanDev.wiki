@@ -1,12 +1,14 @@
 # The importance of healthy code reviews
 
-Having healthy code reviews as a standard part of your engineering department's development cycle is the most important thing you can do for the quality of your software.  When we think of "quality", we usually think of "tests", but healthy code review can have a bigger impact on long-term quality than any amount of testing.
+Having healthy code reviews as a standard part of your development cycle is the most important thing you can do for the quality of your software.
+
+When we think of "quality", we usually think of "tests", but healthy code review can have a bigger impact on long-term quality than any amount of testing.
 
 # Fruits of healthy code reviews
 
-* **Bad ideas spotted early, before they become problems** - We can all write insecure, untestable, unstable, or unmaintainable code that seems to work right until it's in the field and too late to turn back.  Healthy code review can prevent this when nothing else can.
+* **Bad ideas spotted early, before they become problems** - We can all write insecure, untestable, unstable, or unmaintainable code that seems to work right until it's in the field.  Then it's too late to turn back.  Healthy code review can prevent this.
 
-* **Shared knowledge** - Code reviews are learning opportunities for everyone involved - reviewers and reviewees.  Everyone has experience and ideas to share.  Healthy code reviews give everyone something they can use today and in the future.
+* **Shared knowledge** - Code reviews are learning opportunities for everyone involved - reviewers and reviewees.  Everyone has experience and ideas to share.  Healthy code reviews give everyone knowledge they can use today and in the future.
 
 * **Stronger team** - When we review one another's code, we share ideas.  We copy patterns from one another.  We establish "best practices" or at least "team practices".  Do this long enough, and we become comfortable maintaining one another's code.  We learn each other's strengths and weaknesses and how best to support one another.  A strong supportive team is important when things go wrong.
 
@@ -22,7 +24,7 @@ At its most basic level, code review is communication.  Anything we can do to im
 
 * **Set expectations** - When you submit something for review, what kind of feedback are you looking for?  Do you expect the reviewer to run and test your code?  Are you just looking for validation of your approach?  Talk about that.  When you perform a review, do you tell the reviewee exactly what you looked at, thought about, or tested?  Are you giving them false confidence because they think you looked at more than you actually did?  Try to be clear!
 
-* **Attitude** - _Attitude is everything._  The older I get, the more I understand this.  It's true for healthy code review just like it's true for everything else we set out to do in life.  Good religion teaches us to be mindful of our attitudes - of the reasons we do what we do.  When we remember what's truly important, we set our hearts and attitudes right.  Then it's easier to do the right thing and to do it better.  Outcomes are guided by circumstances and attitudes.  We can't always change our circumstances, but we can change our attitudes.
+* **Have the right attitude** - _Attitude is everything._  The older I get, the more I understand this.  It's true for healthy code review just like it's true for everything else we set out to do in life.  Good religion teaches us to be mindful of our attitudes - of the reasons we do what we do.  When we remember what's truly important, we set our hearts and attitudes right.  Then it's easier to do the right thing and to do it better.  Outcomes are guided by circumstances and attitudes.  We can't always change our circumstances, but we can change our attitudes.
 
 That last point is so important that all the rest of my advice will be about attitude.
 
