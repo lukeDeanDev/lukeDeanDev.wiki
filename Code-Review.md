@@ -44,21 +44,25 @@ Instead of making accusations, ask questions.
 
 Assume the best intentions.
 
+Be kind.
+
 ## _The author respects my opinion, wants my advice, and deserves my honest criticism._
 
 If you can't believe this, that's a barrier that's going to limit how effective this process can be, and the team needs to work on this.
 
-Act as if this is true, even if it's not.  Maybe you'll earn some respect.  Maybe you'll look silly.  Maybe they'll stop asking you for reviews.  In any event, you'll have done your best.
+Act as if this were true, even if it's not.  Maybe you'll earn some respect.  Maybe you'll look silly.  Maybe they'll stop asking you for reviews.  In any event, you'll have done your best.
 
 ## _I have valuable feedback to give._
 
-Even if you have no domain knowledge, even if the code is written in a language you don't know, you are still a software engineer and you have the capacity for critical thinking.  You can see patterns.  You can follow patterns.  You can spot when someone has broken a pattern.  When you see that, point it out and question it.  If it was intentional, the author can explain the reason for it and maybe you'll learn something.  If it was unintentional, you prevented them from shipping a bug.
+Even if you have no domain knowledge, even if the code is written in a language you don't know, you are still a software engineer and you have the capacity for critical thinking.  You can see patterns.  You can follow patterns.  You can spot when someone has broken a pattern.  When you see that, point it out and question it.  If it was intentional, the author can explain the reason for it and maybe you'll learn something.  If it was unintentional, then you prevented them from shipping a bug.
 
 You can spot mistakes that the automation and other reviewers might miss.
 
+If you have expertise in an area you are reviewing, then your feedback is especially valuable.  Take this opportunity to teach good habits.  Don't be shy about giving advice.  Reference similar code that solves similar problems and critique the differences between that and the author's code.  You might persuade the author to adopt preexisting patterns.  You might see ways to improve preexisting patterns.
+
 ## _Anything that isn't obvious deserves documentation._
 
-Different teams have different standards about this, but the bottom line is that the author needs to provide enough documentation to you for you to be able to review the code, and enough permanent documentation for someone in the future to maintain it.
+Different teams have different standards about this, but the bottom line is that the author needs to provide enough documentation for you to be able to review the code.  The author also needs to provide enough permanent documentation for someone in the future to maintain the code.
 
 As someone who didn't write the code, you have a valuable perspective on what is and isn't obvious.
 
@@ -80,7 +84,7 @@ The linter and the automated tests can't tell the author if their names are good
 
 ## _The author's approach should make sense._
 
-If you are a domain expert, everyone will expect you to evaluate and comment on this.
+If you are a domain expert, everyone will expect you to evaluate and comment on the author's approach.
 
 If you are not a domain expert, this is an opportunity to learn.
 
@@ -90,7 +94,7 @@ Do you understand what the author is trying to do?  Do you have the big picture?
 
 Conformance of style is good because it helps the team spot abnormalities and maintain one another's code, even if members don't always like the common style.  It's hard to be a team member if you can't agree to a common style.
 
-Is the author not following coding standards?  Point that out.  It's probably an oversight.  Maybe the coding standards need better documentation or the linter needs improving.  Automation doesn't catch everything.  Maybe the author forgot to run the automated checks.  Maybe the author is breaking convention for a good reason.  In that case, it should be documented inline.
+Is the author violating coding standards?  Point that out.  It's probably an oversight.  Maybe the coding standards need better documentation or the linter needs improving.  Automation doesn't catch everything.  Maybe the author forgot to run the automated checks.  Maybe the author is breaking convention for a good reason.  In that case, it should be documented inline.
 
 Innovation is wonderful and worth encouraging.  If the author has made something that can be reused, praise that.  If they've made something that could be reused with a bit of reworking, point that out.  Maybe it's worth the time to do that now.
 
