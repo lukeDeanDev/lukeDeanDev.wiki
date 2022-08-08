@@ -50,7 +50,13 @@ or
 #!/bin/sh
 "C:\Program Files\Beyond Compare 4\bcomp.exe" "$2" "$5" | cat
 ```
-if you installed Beyond Compare globally.  So far I've only done this on Windows, but I expect the procedure is similar on other platforms.
+if you installed Beyond Compare globally.
+
+On Mac, it's the same thing except you have to go dig `bcomp` out of the `Beyond Compare.app`, so something like
+```
+#!/bin/sh
+"/Users/{MyId}/Applications/Beyond Compare.app/Contents/MacOS/bcomp" "$2" "$5" | cat
+```
 
 The numbered arguments pull values from this list of seven things which git will call this script with:
 ```
@@ -81,6 +87,10 @@ I try to avoid globally installing packages.  Globally-installed packages become
 # Atom
 
 Atom is my favorite code editor.  It's lightweight, but extensible.  It's open source.  https://atom.io
+
+_Sadly, it's also being sunset..._
+
+_I guess I need to put my VSCode config here once I get comfortable with one._
 
 ## Atom tips
 
