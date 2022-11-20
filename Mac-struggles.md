@@ -1,11 +1,13 @@
-After 30-40 years of working with computers, I started working with a MacBook.  These are some tips that make it less painful for me.
+In October 2021, after 30-40 years of working with computers, I started working with a MacBook at my new job.  About nine months later, I'd purchased one for myself.  They're very high quality machines, and they're great for productivity.
+
+I still struggle with a number of things, especially when I deviate from "The Apple Way".  I'll try to keep an updated list of these things here for myself.
 
 ## General
 
 The information here will prove to be very useful:  https://www.stuartellis.name/articles/mac-setup/
 
 ## Home and End keys
-Make the Home and End keys do what they're supposed to do.
+Make the Home and End keys do what they're supposed to do.. if you have Home and End keys...
 
 Create ~/Library/KeyBindings/DefaultKeyBinding.dict as
 ```
@@ -32,8 +34,10 @@ Create ~/Library/KeyBindings/DefaultKeyBinding.dict as
 
 ## Mouse
 
+The multiple "Scrolling Speed" settings are important if you're using a mechanical scrollwheel.  Apple's "Magic Mouse" with its imaginary scrollwheel seems to automatically do the right thing without requiring the extra configuration.
+
 System Preferences -> Mouse
-* Scroll Direction (Natural): uncheck this
+* Natural scrolling: uncheck this (We want to scroll down the page when we roll the scrollwheel down.)
 * Tracking Speed: all the way up
 * Scrolling Speed: about midway
 
