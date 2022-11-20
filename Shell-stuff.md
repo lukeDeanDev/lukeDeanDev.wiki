@@ -3,7 +3,7 @@
 ## .aliases
 This shall surely grow
 ```
-alias ll='ls -laF'
+alias ll='ls -laFO'
 ```
 
 # zsh
