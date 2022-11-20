@@ -1,6 +1,6 @@
 In October 2021, after 30-40 years of working with computers, I started working with a MacBook at my new job.  About nine months later, I'd purchased one for myself.  They're very high quality machines, and they're great for productivity.
 
-I still struggle with a number of things, especially when I deviate from "The Apple Way".  I'll try to keep an updated list of these things here for myself.
+I still struggle with a number of things, especially when I deviate from "The Apple Way."  I'll try to keep an updated list of these things here for myself.
 
 ## General
 
