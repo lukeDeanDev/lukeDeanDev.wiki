@@ -76,30 +76,47 @@ Whenever you run a `git diff`, Beyond Compare will show you the diff.  Note that
 
 # Node.js
 
-Node.js moves fast.  You'll want to make it easy to upgrade.  You'll probably also want to make it easy to switch back and forth between different versions for troubleshooting or maintaining different projects that are running on different versions.  This is what `nvm`, Node Version Manager, is for.
+Node.js moves fast.  You'll want to make it easy to upgrade.  You'll probably also want to make it easy to switch back and forth between different versions for troubleshooting or maintaining different projects that are running on different versions.  This is what `nvm`, Node Version Manager, is for.  There's also `asdf` https://github.com/asdf-vm/asdf and `mise` https://mise.jdx.dev/ , but I like `nvm`.
 
-On Windows, get and use `https://github.com/coreybutler/nvm-windows` instead of installing Node.js or npm directly.
+On Mac, use the install script at https://github.com/nvm-sh/nvm
 
-Sometimes I use `yarn` instead of `npm` as my package manager.  My preference has waffled back and forth over the years.  If you're going to use yarn, it's better to install it directly rather than using npm to install yarn as a global package.  This is recommended by the yarn team, and it also allows you to automatically get updates as yarn evolves.  https://yarnpkg.com
+On Windows, get and use https://github.com/coreybutler/nvm-windows
+
+Sometimes, rarely, I use `yarn` instead of `npm` as my package manager.  If I'm using yarn, I use their installer.  It's what they recommend, and it provides automatic updates.  https://yarnpkg.com
+
+Sometimes I use `pnpm` as my package manager.  I use homebrew to install and upgrade it.
+
+Then there's `bun`.  It's a JavaScript runtime, a package manager, and more.  If I'm using `bun`, I use their install script.  https://bun.sh/docs/installation
 
 I try to avoid globally installing packages.  Globally-installed packages become undocumented dependencies for projects which introduce confusion, and it's not possible for different projects to require different versions of such packages.
 
-# Atom
+# Code editing
 
-Atom is my favorite code editor.  It's lightweight, but extensible.  It's open source.  https://atom.io
+I'd rather be thinking about my code than trying to remember hotkeys or navigating menus.  I don't want a lot of distractions when I'm writing code either.
 
-_Sadly, it's also being sunset..._
+For editing plain text in a console window, I use `nano`.  There are some Ctrl keys you have to know, but they're at the bottom of the screen.  For the most part, just use the arrow keys and type.  It doesn't get any simpler in a console window.
 
-_I guess I need to put my VSCode config here once I get comfortable with one._
+Outside the console, I use `Visual Studio Code`. https://code.visualstudio.com/
 
-## Atom tips
+It can handle all kinds of development tasks, like interacting with the code repository, running tests, interacting with databases, and managing cloud infrastructure.  I only use it for editing and linting code.  I use the command line or specialized tools for other tasks.  I'm making use of "settings sync", so it's unlikely that I'd lose my settings, but I'll copy some of them here anyway.
 
-Create the `.atom/recovery` folder in your profile if you run into locking problems.  This was once a workaround for a bug.  I don't know the current state of it.
+Must-have Extensions:  "Atom Material Theme", "ESLint", "Prettier - Code Formatter"
 
-## Atom plugins
-
-- `linter-eslint-node` or `linter-eslint` for older eslint : "Lint JavaScript on the fly, using ESLint"
-- `language-babel` : "JavaScript ES201x, React JSX, Flow and GraphQL Grammar. Babel Transpiler"
-- `prettier-atom` : "Atom plugin for formatting JavaScript using prettier with (optional) prettier-eslint integration"
-- And then there are a number of language-specific plugins that can be useful, like `language-powershell` and `language-vue` if you need those.
+settings.json
+```
+{
+  "workbench.colorTheme": "Atom Material Theme",
+  "editor.formatOnSave": true,
+  "eslint.workingDirectories": [{ "mode": "auto" }],
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.guides.indentation": false,
+  "[terraform]": {
+    "editor.defaultFormatter": "hashicorp.terraform"
+  },
+  "editor.guides.bracketPairs": "active",
+  "javascript.autoClosingTags": false,
+  "editor.accessibilitySupport": "off",
+  "workbench.startupEditor": "none"
+}
+```
 
